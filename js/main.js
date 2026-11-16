@@ -1,4 +1,3 @@
-// Общие функции проекта и поведение, одинаковое для всех страниц.
 document.documentElement.classList.add('js');
 
 function formatPrice(price) {

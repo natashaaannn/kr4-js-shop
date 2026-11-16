@@ -662,7 +662,6 @@ textarea:focus-visible {
   }
 }
 
-/* КР №4: удобная корзина и карточки на небольших экранах. */
 @media (max-width: 767px) {
   .product-card__actions { justify-content: center; width: 100%; }
   .product-card__actions .button { flex: 1 1 130px; }
@@ -678,15 +677,12 @@ textarea:focus-visible {
   .breadcrumbs > * + *::before { margin: 0 6px; }
 }
 
-/* На широкой форме оформления имя не растягивается на всю строку. */
 @media (min-width: 768px) {
   .checkout-section .order-form:not(.order-form--modal-gap) .order-form__field:first-child {
     grid-column: auto;
   }
 }
 
-
-/* КР4 v7: верхние углы раскрытой боковой панели должны быть скруглены на ПК. */
 @media (min-width: 1024px) {
   .catalog-filter-disclosure[open] > .catalog-filters { border-radius: 12px; }
 }

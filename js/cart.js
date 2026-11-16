@@ -1,4 +1,3 @@
-// Корзина: DOM, количество, промокод и подсчёт итоговой суммы.
 const cartList = document.querySelector('#cart-list');
 const cartEmpty = document.querySelector('#cart-empty');
 const cartSummary = document.querySelector('#cart-summary');
@@ -8,7 +7,6 @@ const promoMessage = document.querySelector('#promo-message');
 const cartHeading = document.querySelector('#cart-items-heading');
 const cartItemsSection = document.querySelector('#cart-items-section');
 
-// Ссылка «Заказать» из карточки товара добавляет его в корзину один раз.
 const productId = new URLSearchParams(window.location.search).get('product');
 if (productId !== null) {
   const item = findProductById(products, Number(productId));

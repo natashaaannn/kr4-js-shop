@@ -1,4 +1,3 @@
-// Одна страница товара для всех десяти позиций.
 const params = new URLSearchParams(window.location.search);
 const requestedId = params.has('product') ? Number(params.get('product')) : 1;
 const selectedProduct = findProductById(products, requestedId);
@@ -80,7 +79,6 @@ if (!selectedProduct) {
   document.querySelector('.breadcrumbs__current').textContent = selectedProduct.title;
   document.title = `${selectedProduct.title} — SpookyShop`;
   document.querySelector('meta[name="description"]').content = selectedProduct.description;
-  // Одна таблица характеристик для любого товара: данные берутся из products.
   const characteristics = [
     ['Категория', categoryNames[selectedProduct.category]],
     ['Особенности', selectedProduct.feature],

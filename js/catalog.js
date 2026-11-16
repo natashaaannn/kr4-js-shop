@@ -1,4 +1,3 @@
-// Каталог: состояние фильтров, поиск, сортировка, избранное и рендер DOM.
 const productsContainer = document.querySelector('[data-products-container]');
 
 if (productsContainer) {
@@ -121,7 +120,6 @@ if (productsContainer) {
     catalogState.minPrice = 0;
     catalogState.maxPrice = Infinity;
     filterForm.querySelector('[name="price-to"]').setCustomValidity('');
-    // Событие reset происходит до сброса полей браузером, а состояние уже обновлено.
     renderProducts();
   });
   filterForm.querySelector('[name="price-to"]').addEventListener('input', (event) => {

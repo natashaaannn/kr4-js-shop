@@ -1,4 +1,3 @@
-// Избранное: отдельная страница для товаров, отмеченных сердечком.
 const favoritesGrid = document.querySelector('#favorites-grid');
 const favoritesEmpty = document.querySelector('#favorites-empty');
 

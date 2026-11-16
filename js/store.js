@@ -1,5 +1,3 @@
-// Хранение корзины, избранного и промокода в браузере.
-// В localStorage сохраняются только id товаров и количество, не личные данные.
 const CART_KEY = 'spookyshop-cart-v1';
 const FAVORITES_KEY = 'spookyshop-favorites-v1';
 const PROMO_KEY = 'spookyshop-promo-v1';
@@ -19,7 +17,6 @@ function writeStorage(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch (error) {
-    // Магазин остаётся работоспособным, даже если хранение браузером запрещено.
   }
 }
 

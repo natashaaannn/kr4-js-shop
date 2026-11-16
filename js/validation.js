@@ -1,4 +1,3 @@
-// Проверка формы на странице оформления заказа. Личные данные не сохраняются.
 const orderForm = document.querySelector('#order-form');
 
 if (orderForm) {

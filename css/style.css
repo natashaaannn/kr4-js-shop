@@ -655,7 +655,6 @@ html {
   display: none !important;
 }
 
-/* КР №4: единые карточки, хлебные крошки и новые состояния магазина. */
 .breadcrumbs > * + *::before {
   content: '/';
   display: inline-block;
@@ -701,7 +700,6 @@ html {
   line-height: 1;
   cursor: pointer;
 }
-/* Бейджи не накладываются на изображение: они в строке с категорией. */
 .product-card__meta {
   display: flex;
   flex-wrap: wrap;
@@ -717,7 +715,6 @@ html {
   font-size: 10px;
   box-shadow: none;
 }
-/* Сердечко стоит в собственном месте в верхней строке, не поверх картинки. */
 .product-card__meta .product-card__favorite {
   position: static;
   flex: 0 0 38px;
@@ -861,8 +858,6 @@ html {
 .cart-summary__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
 .cart-summary__disclaimer { color: #d7c4e2; font-size: 14px; }
 
-/* Финальные исправления интерфейса КР №4. */
-/* Верхний блок поиска, категории и сортировки — ровные колонки и высота. */
 .catalog-controls {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -904,7 +899,7 @@ html {
   padding-right: 50px;
 
 }
-/* Контраст на ярком фоне паутины: отдельная непрозрачная подложка. */
+
 .catalog-extra-actions {
   display: flex;
   gap: 12px;
@@ -932,7 +927,6 @@ html {
 }
 .catalog-extra-actions .button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
-/* Избранное использует тот же блок пустого состояния, что и корзина. */
 .favorites-section { margin-bottom: 32px; }
 .favorites-grid { margin: 18px 0 0; }
 .favorites-grid[hidden] { display: none !important; }
@@ -942,13 +936,11 @@ html {
   .catalog-extra-actions .button { flex: 1 1 100%; }
 }
 
-/* На широких карточках все управляющие элементы остаются в верхней строке. */
 @media (min-width: 640px) {
   .product-card__meta { flex-wrap: nowrap; }
   .product-card__meta .product-card__category { flex: 1 1 0; overflow-wrap: normal; }
 }
 
-/* Последняя настройка: одинаковые короткие стрелки у выпадающих списков. */
 .catalog-controls__select,
 .order-form__select {
   -webkit-appearance: none;
@@ -963,11 +955,10 @@ html {
   background-repeat: no-repeat;
   background-size: 12px 8px;
 }
-/* В заказе и обратной связи списки больше не растягиваются на всю строку. */
+
 #order-select-product,
 #feedback-subject { width: 100%; max-width: 420px; }
 
-/* Флажки в каталоге и во всех формах одного размера и цвета. */
 input[type="checkbox"],
 .order-form__checkbox {
   width: 16px;
@@ -976,7 +967,6 @@ input[type="checkbox"],
   flex-shrink: 0;
 }
 
-/* Одинаковое пустое состояние для корзины и избранного. */
 .shop-empty {
   padding: 28px 24px;
   margin: 18px 0 0;
@@ -995,7 +985,6 @@ input[type="checkbox"],
   #feedback-subject { max-width: 100%; }
 }
 
-/* КР4: один блок всех фильтров в левой панели каталога. */
 .catalog-filter-disclosure .catalog-filters { background: #222222; }
 .catalog-filter-disclosure .catalog-controls {
   display: flex;
@@ -1026,7 +1015,6 @@ input[type="checkbox"],
 .catalog-filter-disclosure .filters-form__actions .button--secondary:hover { background: #ff6a00; color: #150d1d; }
 .catalog-filter-disclosure .filters-form__fieldset { min-width: 0; }
 
-/* Раздельные страницы корзины и оформления: общие элементы интерфейса. */
 .checkout-step__title {
   color: #ff8c24;
   text-transform: uppercase;
@@ -1063,7 +1051,6 @@ input[type="checkbox"],
   .checkout-section .checkout-form .order-form__button--submit { width: 100%; }
 }
 
-/* v6 UI polish: unified cards, rounded corners and consistent filter/contact controls. */
 .catalog-filters {
   grid-area: filters;
   padding: var(--space-md);
@@ -1116,10 +1103,8 @@ input[type="checkbox"],
   background-color: #1d1c1f;
 }
 
-/* КР4 v7: единая типографика трёх шагов оформления. */
 .cart-summary > .checkout-step__title { margin-top: 0; }
 
-/* Итог оформления: без повторения товаров, только понятная стоимость. */
 .order-summary {
   padding: 24px;
 }

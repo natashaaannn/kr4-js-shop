@@ -1,5 +1,3 @@
-// Страница оформления: краткая сводка стоимости и пустое состояние.
-// Данные корзины и промокод берутся из localStorage через store.js.
 const orderSummary = document.querySelector('#order-summary');
 const orderSection = document.querySelector('#checkout-section');
 const orderEmpty = document.querySelector('#order-empty');
